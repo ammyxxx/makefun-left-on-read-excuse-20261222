@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-ENTRY = 'I was waiting to give it a proper answer, and it became a research project.'
+ENTRY = 'I was waiting to give it a proper answer, which is how your two-word question became my three-day research project.'
 
 
 def main():
