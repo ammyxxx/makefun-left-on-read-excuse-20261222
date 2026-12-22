@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-ENTRY = 'I was waiting to give it a proper answer, which is how your two-word question became my three-day research project.'
+ENTRY = 'I left you on read because your "quick question" made me open 14 browser tabs, verify three obscure facts, and win an imaginary argument in the shower. Anyway, yes.'
 
 
 def main():
